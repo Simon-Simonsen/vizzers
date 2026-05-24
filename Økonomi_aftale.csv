@@ -1,0 +1,27 @@
+"Kommunernes budgetter, hovedkonti efter kommune, dranst, art,"
+"prisenhed, hovedkonto og tid"
+
+" "," "," "," "," ","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025","2026"
+"Hele landet"
+" ","1 Driftskonti"
+" "," ","I alt (netto)"
+" "," "," ","Løbende priser (1.000 kr.)"
+" "," "," "," ","0 Byudvikling, bolig- og miljøforanstaltninger",5414740,5667595,6080541,5769402,5569413,5654393,6154916,5968506,6028969,6407286,6539781,5550367,5701829,5715854,5776684,6230944,6601351,7259689,7933275,7890707
+" "," "," "," ","1 Forsyningsvirksomheder m.v.",-2821362,-2737560,-2324118,-567900,-176169,-271795,-176050,-149411,-173124,-270833,-254403,-162836,-190643,-237231,-59287,-244152,-159814,-124299,-517604,-603319
+" "," "," "," ","2 Transport og infrastruktur",7025939,7091113,7406205,7822754,7785359,7933014,8471072,8650782,8802277,8749679,8803211,8704929,8827186,9162483,8846690,8835452,9464146,10097193,10314961,10332812
+" "," "," "," ","3 Undervisning og kultur",53515528,55636581,58652826,60998504,61278184,61817294,62226609,62534322,64160573,64306722,65177058,65873246,66312056,68278604,69481105,71124659,73288933,76367750,79977241,82635588
+" "," "," "," ","4 Sundhedsområdet",13937557,14973587,16396210,16952690,17672848,25666145,26440232,27117378,27472231,28309586,28998379,30492342,31343682,32129134,32652073,33138499,34188957,35734796,37449773,38797550
+" "," "," "," ","5 Sociale opgaver og beskæftigelse",167478770,175493835,186452994,211162927,219880968,228741066,227935041,214482389,210927591,216524658,217665859,220041797,221749318,229207746,244427917,249793343,254445404,274699499,291689634,305193413
+" "," "," "," ","6 Fællesudgifter og administration",28505537,31851347,34367217,35793522,36149209,37492280,38384967,37452286,38815500,39837044,40759447,41567577,42859780,45052347,47127192,46439103,48515825,51194836,53862895,55409031
+
+"Data bliver ikke revideret. Senere rettelser kan dog forekomme, hvis "
+"der opdages fejl i data eller databehandlingen. Disse rettelser vil "
+"slå igennem i statistikken som enten ekstraordinære rettelser eller i "
+"forbindelse med planlagte opdateringer af statistikken. Se alle "
+"ændringer i tabellerne siden december 2020 vedrørende budgetter og "
+"årsregnskaber for kommuner og regioner i Statistikdokumentationen "
+"under &quot;Præcision og pålidelighed&quot; (Praksis for revisioner): "
+"https://www.dst.dk/da/Statistik/dokumentation/statistikdokumentation/-"
+"budgetter-og-aarsregnskaber-for-kommuner-og-regioner/praecision-og-pa-"
+"alidelighed "
+
